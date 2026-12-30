@@ -1,0 +1,1 @@
+{ "name": "ed-board", "private": true, "type": "module", "scripts": { "test": "node test/ai.test.js && node test/admission.test.js && node test/firestore.test.js && node test/gdrive.test.js && node test/proxy.test.js && node test/clinical-regression.test.js && node test/lists-and-boot.test.js", "dev": "npx serve ." } }
