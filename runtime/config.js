@@ -11,7 +11,7 @@
 window.EDBOARD_AUTH = {
   provider: 'gdrive',
   ownerEmail: 'learnstev12@gmail.com',
-  googleClientId: '',
+  googleClientId: '301018022753-0jn3vok8v09jgv2srjv3mhijppt17mif.apps.googleusercontent.com',
   driveFolderName: '急診看板_EDBoard',
   driveFileName: 'edboard-store.json'
 };
